@@ -1,0 +1,6 @@
+# Configuration locale (contient les URLs de webhook Discord)
+config.json
+
+# Binaires compilés
+/homego
+/homego.exe

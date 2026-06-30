@@ -6,7 +6,6 @@ import (
 	"github.com/shirou/gopsutil/v4/disk"
 )
 
-// Sous Windows, gopsutil accepte "/" et l'interprète comme le volume système.
 const diskRootPath = "/"
 
 type DiskStats struct {

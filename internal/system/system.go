@@ -19,7 +19,7 @@ func GetSystemStats(ctx context.Context) (Stats, error) {
 
 	mem, err := getMemoryStats(ctx)
 	if err != nil {
-		return Stats{}, fmt.Errorf("collecte mémoire: %w", err)
+		return Stats{}, fmt.Errorf("collecte memoire: %w", err)
 	}
 
 	disk, err := getDiskStats(ctx)
